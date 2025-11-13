@@ -1,0 +1,394 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+body{
+    min-width: 320px;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url(images/fon.png);
+    background-position: center;
+}
+
+.box{
+    width: 80%;
+    margin: 0 auto;
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.nav_refs{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 78%;
+}
+
+.nav_refs a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: roboto condensed;
+}
+
+.nav_refs a:hover{
+    border-bottom: 1px solid #00B2A0;
+}
+
+.header_title{
+    margin-top: 110px;
+    color: #0D302C;
+    text-align: center;
+    font-size: 200px;
+    font-family: roboto condensed;
+}
+
+.header_text{
+    font-size: 24px;
+    text-align: center;
+    margin: 20px;
+    font-family: roboto condensed;
+}
+
+.about{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 100px 0;
+}
+
+.selection_title{
+    color:#01353E;
+    font-size: 48px;
+    text-align: center;
+    padding: 0 0 90px;
+    font-family: roboto condensed;
+}
+
+.box p {
+    font-family: roboto condensed;
+    font-size: 18px;
+    margin: 20px;
+}
+
+.box4 p {
+    font-family: roboto condensed;
+    font-size: 18px;
+}
+
+.about_text{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.about_text p{
+    width: 45%;
+    padding: 20px 0;
+    font-size: 18px;
+    font-family: roboto condensed;
+}
+
+.heights_title{
+    color:#01353E;
+    font-size: 48px;
+    text-align: center;
+    padding: 40px 0 40px;
+    font-family: roboto condensed;
+    margin: 40px;
+}
+
+.text_pokori{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.text_pokori p{
+    padding: 20px;
+    font-size: 18px;
+    color: #242121;
+    margin: 10px;
+    font-family: roboto condensed;
+}
+
+.heights{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.picture{
+    padding: 40px 0 30px 0;
+    width: 100%;
+}
+
+.box1{
+    width: 50%;
+}
+
+.box2{
+    width: 50%;
+}
+
+.teams{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 90%;
+    padding-left: 110px;
+    padding-bottom: 70px;
+}
+.team div {
+    margin: 10px;
+}
+.teams_person{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    max-width: 330px;
+    max-height: 450px;
+    margin: 100px;
+}
+
+.team_person h2{
+    color: #242121;
+    font-family: roboto condensed;
+    font-size: 18px;
+    font-style: normal;
+    text-align: center;
+}
+
+.team_person p{
+    color: #242121;
+    font-family: roboto condensed;
+    font-size: 14px;
+    font-style: normal;
+    text-align: center;
+}
+
+.team_person img{
+    min-width: 330px;
+    min-height: 450px;
+    margin: 5px;
+    object-fit: contain;
+}
+
+.pocket{
+    background-color: rgb(254, 245, 235);
+    min-height: 120vh;
+}
+
+.pockets{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.pocket_box{
+    min-width: 360px;
+    min-height: 566px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border: 6px solid white;
+    background-color: white;
+}
+
+.pocket_box h2{
+    color:#01353E;
+    font-family: roboto condensed;
+    font-size: 36px;
+    font-style: normal;
+    margin-top: 40px;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.pocket_box h3{
+    color:#01353E;
+    font-family: roboto condensed;
+    font-size: 36px;
+    font-style: normal;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.pocket_box h3::after{
+    content: "$";
+    color:#01353E;
+    font-family: roboto condensed;
+    font-size: 18px;
+    font-style: normal;
+}
+
+.pocket_box p{
+    color: #242121;
+    font-family: roboto condensed;
+    font-size: 14px;
+    font-style: normal;
+    margin-bottom: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+footer{
+    margin: 0;
+    background: #00B2A0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+@media screen and (max-width:768px) {
+    .header_title {
+        font-size: 100px;
+    }
+
+    .logo{
+        display: none;
+    }
+
+    .nav_refs{
+        width: 100%;
+    }
+    header{
+        object-fit: cover;
+    }
+    .box2{
+        display: none;
+        width: 0;
+        height: 0;
+    }
+    .box1{
+        display: flex;
+        width: 80%;
+        align-content: flex-end;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        margin: 25px;
+    
+    }
+
+   
+
+    .heights_title{
+        margin: 20px;
+    }
+
+    .teams{
+        flex-wrap: wrap;
+        align-content: center;
+        justify-content: center;
+    }
+
+    .pockets{
+        flex-wrap: wrap;
+        overflow: hidden;
+        padding-bottom: 30px;
+    }
+    
+    .pocket_box{
+        margin: 10px;
+    }
+
+   
+}
+
+@media screen and (max-width:420px){
+    .nav_refs {
+        flex-direction: column;
+    }
+
+    .about_text p{
+        width: 100%;
+    }
+
+    header{
+        min-height: 120vh;
+    }
+
+    .selection_title{
+        font-size: 38px;
+        padding: 0 0 30px;
+    
+    }
+    .box p {
+        margin: 10px;
+    }
+    .heights_title{
+        padding: 20px 0 20px;
+        font-size: 38px;
+    }
+
+    .teams{
+        padding-left: 0px;
+        width: 100%;
+    }
+
+    .text_pokori p{
+        padding: 0;
+    }
+}
+
+@media screen and (max-width:1024px){
+    header{
+        min-height: 120vh;
+    }
+    .box4 p {
+        margin: 25px;
+    }
+
+    .selection_title{
+        padding: 30px 30px 30px; 
+        margin: 20px;
+    }
+
+    .about{
+        padding: 20px 0;
+    }
+
+    .heights_title{
+        margin: 20px;
+    }
+
+    .teams {
+        width: 100%;
+        padding-left: 0px;
+    }
+    .pocket_box {
+        margin: 10px;
+        min-width: 260px;
+        min-height: 466px;
+    }
+
+    .box{
+        width: 80%;
+    }
+
+    .pockets{
+        padding-bottom: 40px;
+    }
+}
